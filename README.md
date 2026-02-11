@@ -1,16 +1,87 @@
-## Hi there 👋
+# Hi, I'm Anakha Jose
 
-<!--
-**Anakhajose123/Anakhajose123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile.
+I am passionate about transforming data into meaningful insights and building machine learning solutions to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+* Interested in Data Analysis and Machine Learning
+* Strong focus on Exploratory Data Analysis (EDA)
+* Experience in Classification and Regression models
+* Skilled in data preprocessing and feature engineering
+* Interested in model evaluation and deployment
+* Continuously learning and improving my technical skills
+
+---
+
+## Technical Skills
+
+### Programming
+
+* Python
+
+### Data Analysis
+
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+
+### Machine Learning
+
+* Scikit-learn
+* Classification Algorithms
+* Regression Algorithms
+* Model Evaluation Techniques
+
+### Deployment
+
+* Streamlit
+* GitHub
+
+---
+
+## Projects
+
+### Loan Prediction (Classification Project)
+
+* Performed complete EDA
+* Data preprocessing and encoding
+* Model comparison and best model selection
+* Model deployment
+
+### Telco Customer Churn Analysis
+
+* Data cleaning and transformation
+* Exploratory Data Analysis
+* Feature engineering
+* Classification modeling
+
+### Regression Projects
+
+* Random Forest Regressor
+* R2 score evaluation
+* Model deployment
+
+---
+
+## What I Focus On
+
+* Structured and detailed EDA
+* Data-driven decision making
+* Model optimization
+* Performance evaluation
+* Clean and simple deployment
+
+---
+
+## Connect With Me
+
+* LinkedIn: Add your LinkedIn link
+* Email: Add your email address
+
+---

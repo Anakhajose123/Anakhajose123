@@ -81,7 +81,7 @@ I am passionate about transforming data into meaningful insights and building ma
 
 ## Connect With Me
 
-* LinkedIn: anakha-jose-95875035b
+* LinkedIn: https://www.linkedin.com/in/anakha-jose-95875035b
 * Email: anakhajose2001@gmail.com
 
 ---

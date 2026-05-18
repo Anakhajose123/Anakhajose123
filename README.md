@@ -82,6 +82,6 @@ I am passionate about transforming data into meaningful insights and building ma
 ## Connect With Me
 
 * LinkedIn: Add your LinkedIn link
-* Email: Add your email address
+* Email: anakhajose2001@gmail.com
 
 ---
